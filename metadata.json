@@ -1,0 +1,6 @@
+{
+  "name": "Zenith Saga",
+  "description": "Zenith Saga: Anime Chronicles - An open-world 3D anime MMORPG with first-person perspective, real-time combat, character customization, evolving pets, skill trees, metropolis, and secret dungeons.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
